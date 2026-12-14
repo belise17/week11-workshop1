@@ -1,0 +1,15 @@
+{
+  "owner": "Belise",
+  "balance": 150000,
+  "transactions": [
+    {
+      "id": "seed-001",
+      "type": "receive",
+      "amount": 150000,
+      "fee": 0,
+      "date": "2026-12-01T09:00:00.000Z",
+      "contact": "Alice",
+      "note": "Initial example transaction"
+    }
+  ]
+}
