@@ -1,0 +1,20 @@
+{
+  "name": "momo-ledger-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-money transaction ledger migrated to strict TypeScript",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}
